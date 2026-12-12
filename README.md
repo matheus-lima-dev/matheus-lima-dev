@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Matheus 👋
 
-<!--
-**matheus-lima-dev/matheus-lima-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [Fercenti Tecnologia](https://github.com/fercenti-technology), a digital agency in Salvador, Brazil, focused on paid traffic, websites and marketing analytics for small businesses.
 
-Here are some ideas to get you started:
+I'm transitioning into **data**: I use campaign data to help clients decide where to invest, and I'm building toward a career in **data engineering**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I work with
+- **Paid traffic:** Meta Ads, Google Ads
+- **Tracking & analytics:** Google Tag Manager, GA4, Meta Pixel
+- **Web:** WordPress + Elementor, HTML & CSS
+- **Data:** SQL (PostgreSQL), Excel
+
+### 📚 Currently learning
+JavaScript · Looker Studio · Power BI · Python · APIs & n8n
+
+### 🎯 Goal
+Turning marketing data into decisions, and growing into a data engineer.
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/matheus-lima-ferreira-969563225/) · [Fercenti](fercenti.com.br)
